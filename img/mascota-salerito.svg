@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <rect width="400" height="320" fill="#0b0910"/>
+  <circle cx="200" cy="158" r="112" fill="#f3e9d2" fill-opacity="0.09"/>
+  <!-- Hilos de marioneta -->
+  <g stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.8">
+    <line x1="164" y1="0" x2="164" y2="96"/>
+    <line x1="236" y1="0" x2="236" y2="96"/>
+    <line x1="126" y1="0" x2="126" y2="188"/>
+    <line x1="274" y1="0" x2="274" y2="188"/>
+  </g>
+  <!-- Tapa perforada de salero -->
+  <path d="M156,112 C156,74 244,74 244,112 Z" fill="#94a3b8" stroke="#1e293b" stroke-width="3"/>
+  <circle cx="182" cy="96" r="3" fill="#060408"/>
+  <circle cx="200" cy="90" r="3" fill="#060408"/>
+  <circle cx="218" cy="96" r="3" fill="#060408"/>
+  <!-- Cuerpo de salero -->
+  <rect x="148" y="112" width="104" height="148" rx="16" fill="#e5dec9" stroke="#292524" stroke-width="4"/>
+  <!-- Brazos articulados -->
+  <line x1="148" y1="158" x2="120" y2="196" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
+  <line x1="252" y1="158" x2="280" y2="196" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
+  <!-- Ojos pintados y sonrisa fija -->
+  <circle cx="178" cy="158" r="10" fill="#060408"/>
+  <circle cx="222" cy="158" r="10" fill="#060408"/>
+  <circle cx="178" cy="158" r="2.8" fill="#f59e0b"/>
+  <circle cx="222" cy="158" r="2.8" fill="#f59e0b"/>
+  <path d="M174,196 Q200,214 226,196" fill="none" stroke="#1c1917" stroke-width="4" stroke-linecap="round"/>
+</svg>

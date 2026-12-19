@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#060408"/>
+  <radialGradient id="redg" cx="50%" cy="35%" r="55%">
+    <stop offset="0%" stop-color="#dc2626" stop-opacity="0.34"/>
+    <stop offset="100%" stop-color="#060408" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="640" height="360" fill="url(#redg)"/>
+  <!-- Marcos de puertas -->
+  <rect x="26" y="42" width="116" height="276" fill="#040306" stroke="#2d2b36" stroke-width="4"/>
+  <rect x="498" y="42" width="116" height="276" fill="#040306" stroke="#2d2b36" stroke-width="4"/>
+  <!-- Escritorio y monitores -->
+  <rect x="190" y="232" width="260" height="94" rx="6" fill="#18161f" stroke="#322e3d" stroke-width="3"/>
+  <rect x="210" y="164" width="84" height="66" rx="6" fill="#12141a" stroke="#3f4454" stroke-width="2.5"/>
+  <rect x="218" y="172" width="68" height="50" rx="3" fill="#15352c"/>
+  <circle cx="330" cy="196" r="26" fill="#14161d" stroke="#475569" stroke-width="2.5"/>
+  <rect x="380" y="206" width="46" height="22" rx="4" fill="#232530"/>
+  <circle cx="416" cy="217" r="3" fill="#ef4444"/>
+  <!-- Reloj y REC -->
+  <circle cx="42" cy="24" r="5" fill="#ef4444"/>
+  <text x="56" y="29" font-family="monospace" font-size="13" font-weight="700" fill="#fca5a5">REC · OFICINA DE SEGURIDAD</text>
+  <text x="614" y="30" text-anchor="end" font-family="monospace" font-size="18" font-weight="800" fill="#f3e9d2">12:00 AM</text>
+  <!-- Ojos tenues en la puerta izquierda -->
+  <circle cx="74" cy="144" r="4" fill="#ef4444"/>
+  <circle cx="94" cy="144" r="4" fill="#ef4444"/>
+</svg>

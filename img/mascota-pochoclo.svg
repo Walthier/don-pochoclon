@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <rect width="400" height="320" fill="#08060b"/>
+  <circle cx="200" cy="150" r="118" fill="#f59e0b" fill-opacity="0.1"/>
+  <!-- Caja a rayas con ojos de lamparita (El Fundador) -->
+  <polygon points="122,124 278,124 252,292 148,292" fill="#c0392b" stroke="#f3e9d2" stroke-width="3"/>
+  <polygon points="154,124 182,124 174,292 156,292" fill="#f3e9d2" opacity="0.82"/>
+  <polygon points="218,124 246,124 238,292 220,292" fill="#f3e9d2" opacity="0.82"/>
+  <circle cx="152" cy="100" r="28" fill="#e7d5a1"/>
+  <circle cx="200" cy="84" r="34" fill="#f3e9d2"/>
+  <circle cx="248" cy="100" r="28" fill="#d7b25c"/>
+  <ellipse cx="200" cy="104" rx="46" ry="18" fill="#060408"/>
+  <!-- Ojos de lamparita cálida -->
+  <circle cx="178" cy="104" r="10" fill="#f59e0b"/>
+  <circle cx="222" cy="104" r="10" fill="#f59e0b"/>
+  <circle cx="178" cy="104" r="4" fill="#fef3c7"/>
+  <circle cx="222" cy="104" r="4" fill="#fef3c7"/>
+</svg>

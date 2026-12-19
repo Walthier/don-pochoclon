@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <rect width="480" height="300" fill="#110c14"/>
+  <circle cx="240" cy="145" r="105" fill="#f59e0b" fill-opacity="0.1"/>
+  <polygon points="154,118 326,118 302,244 178,244" fill="#c0392b" stroke="#f3e9d2" stroke-width="3"/>
+  <rect x="190" y="118" width="22" height="126" fill="#f3e9d2" opacity="0.85"/>
+  <rect x="268" y="118" width="22" height="126" fill="#f3e9d2" opacity="0.85"/>
+  <circle cx="186" cy="104" r="24" fill="#f3e9d2"/>
+  <circle cx="222" cy="94" r="26" fill="#f59e0b"/>
+  <circle cx="258" cy="96" r="26" fill="#d97706"/>
+  <circle cx="294" cy="106" r="22" fill="#f3e9d2"/>
+  <circle cx="130" cy="228" r="16" fill="#f59e0b"/>
+  <circle cx="350" cy="228" r="16" fill="#dc2626"/>
+  <circle cx="386" cy="228" r="16" fill="#f3e9d2"/>
+  <text x="240" y="280" text-anchor="middle" font-family="monospace" font-size="13" fill="#f3e9d2">COMBO FAMILIAR · DOBLE + 3 SALSAS</text>
+</svg>
