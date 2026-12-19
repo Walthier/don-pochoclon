@@ -92,6 +92,8 @@ nav a{
 }
 
 .btn{
+    display:inline-block;
+    text-decoration:none;
     background:var(--secundario);
     color:white;
     border:none;
@@ -152,59 +154,21 @@ nav a{
 /* CONTACTO */
 .contacto{
     padding:80px 8%;
+    text-align:center;
 }
 
-.formulario{
-    max-width:600px;
-    margin:auto;
+.contacto-box{
+    max-width:560px;
+    margin:0 auto;
     display:flex;
     flex-direction:column;
-    gap:15px;
+    align-items:center;
+    gap:20px;
 }
 
-input,
-textarea{
-    padding:15px;
-    border:none;
-    border-radius:10px;
-}
-
-textarea{
-    resize:none;
-    height:150px;
-}
-
-.form-demo-note{
-    text-align:center;
-    font-size:0.88rem;
-    color:#f3f3f3;
-    opacity:0.9;
-}
-
-.form-feedback{
-    display:none;
-    padding:14px 16px;
-    border-radius:10px;
-    font-size:0.95rem;
+.contacto-texto{
+    font-size:1.1rem;
     line-height:1.5;
-    font-weight:bold;
-    text-align:center;
-}
-
-.form-feedback.visible{
-    display:block;
-}
-
-.form-feedback.info{
-    background:#1f2e22;
-    color:#ffe082;
-    border:2px solid var(--secundario);
-}
-
-.form-feedback.error{
-    background:#5a1616;
-    color:#ffffff;
-    border:2px solid #ffb703;
 }
 
 /* FOOTER */
@@ -277,21 +241,22 @@ footer{
     <div class="cards">
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=800" alt="Combo Clásico">
+            <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=800" alt="Combo Clásico de Don Pochoclón: bocados de pollo crocante sumergidos en salsa">
             <h3>Combo Clásico</h3>
             <p>Cono de pollo + salsa cheddar.</p>
             <button class="btn">$5.000</button>
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800" alt="Combo Picante">
+            <!-- TODO: esta imagen de Unsplash muestra una pizza; reemplazá el src si querés una foto de pollo picante -->
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800" alt="Imagen ilustrativa del Combo Picante de Don Pochoclón: comida caliente servida en porciones">
             <h3>Combo Picante</h3>
             <p>Pollo crocante con salsa especial.</p>
             <button class="btn">$6.500</button>
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?w=800" alt="Combo Familiar">
+            <img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?w=800" alt="Combo Familiar de Don Pochoclón: canasta abundante de alitas de pollo crocante con salsas">
             <h3>Combo Familiar</h3>
             <p>Doble porción + 3 salsas.</p>
             <button class="btn">$9.500</button>
@@ -303,14 +268,14 @@ footer{
 <section class="contacto" id="contacto">
     <h2 class="titulo">Contacto</h2>
 
-    <form class="formulario" id="contact-form" novalidate>
-        <input type="text" name="nombre" id="nombre" placeholder="Nombre" required>
-        <input type="email" name="correo" id="correo" placeholder="Correo" required>
-        <textarea name="mensaje" id="mensaje" placeholder="Mensaje" required></textarea>
-        <button class="btn" type="submit">Enviar</button>
-        <p class="form-demo-note">* Formulario de demostración: esta página es una práctica y no envía datos reales.</p>
-        <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
-    </form>
+    <div class="contacto-box">
+        <p class="contacto-texto">
+            ¿Tenés una consulta sobre Don Pochoclón o nuestros combos? Mandanos un correo directo.
+        </p>
+        <a class="btn" href="mailto:kevintobiasmartinez@gmail.com">
+            Escribinos
+        </a>
+    </div>
 </section>
 
 <footer>
@@ -327,34 +292,6 @@ footer{
 function verCombos(){
     document.getElementById("combos")
     .scrollIntoView({behavior:"smooth"});
-}
-
-const contactForm = document.getElementById("contact-form");
-const formFeedback = document.getElementById("form-feedback");
-
-if (contactForm && formFeedback) {
-    contactForm.addEventListener("submit", function (event) {
-        event.preventDefault();
-        const nombre = document.getElementById("nombre").value.trim();
-        const correo = document.getElementById("correo").value.trim();
-        const mensaje = document.getElementById("mensaje").value.trim();
-
-        if (!nombre || !correo || !mensaje) {
-            formFeedback.textContent = "Completá tu nombre, correo y mensaje para probar el formulario de demostración.";
-            formFeedback.className = "form-feedback visible error";
-            return;
-        }
-
-        if (!correo.includes("@") || !correo.includes(".")) {
-            formFeedback.textContent = "Ingresá un correo con formato válido (por ejemplo, nombre@correo.com).";
-            formFeedback.className = "form-feedback visible error";
-            return;
-        }
-
-        formFeedback.textContent = "✓ Envío simulado para " + nombre + ". Don Pochoclón es una página de demostración, por lo que este formulario no envía datos reales.";
-        formFeedback.className = "form-feedback visible info";
-        contactForm.reset();
-    });
 }
 </script>
 
